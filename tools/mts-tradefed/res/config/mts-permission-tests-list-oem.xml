@@ -43,6 +43,7 @@
     <option name="compatibility:module-arg" value="CtsHibernationTestCases:exclude-annotation:android.permission.cts.MtsIgnore" />
     <option name="compatibility:include-filter" value="CtsRoleTestCases" />
     <option name="compatibility:module-arg" value="CtsRoleTestCases:exclude-annotation:android.permission.cts.MtsIgnore" />
+    <option name="compatibility:include-filter" value="CtsRoleMultiUserTestCases" />
     <option name="compatibility:include-filter" value="CtsSafetyCenterTestCases" />
     <option name="compatibility:module-arg" value="CtsSafetyCenterTestCases:exclude-annotation:android.permission.cts.MtsIgnore" />
     <option name="compatibility:include-filter" value="GtsIncidentManagerTestCases" />
