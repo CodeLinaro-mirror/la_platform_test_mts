@@ -17,9 +17,15 @@
 <configuration description="List of crashrecovery MTS tests that need root access.">
 
   <option name="compatibility:include-filter" value="CtsRootPackageWatchdogTestCases" />
+  <option name="compatibility:include-filter" value="CrashRecoveryModuleTests" />
+  <option name="compatibility:include-filter" value="RollbackPackageHealthObserverTests" />
+  <option name="compatibility:include-filter" value="PackageWatchdogTest" />
 
   <!-- Enable MainlineTestModuleController. -->
   <option name="compatibility:module-arg" value="CtsRootPackageWatchdogTestCases:enable:true" />
+  <option name="compatibility:module-arg" value="CrashRecoveryModuleTests:enable:true" />
+  <option name="compatibility:module-arg" value="PackageWatchdogTest:enable:true" />
+  <option name="compatibility:module-arg" value="RollbackPackageHealthObserverTests:enable:true" />
 
 </configuration>
 
