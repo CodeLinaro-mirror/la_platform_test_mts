@@ -2,6 +2,7 @@
 
     <option name="compatibility:include-filter" value="uprobestats-test test.SmokeTest" />
     <option name="compatibility:include-filter" value="libuprobestats_test" />
+    <option name="compatibility:include-filter" value="uprobestats_libbpf_android_test" />
 
     <!-- use MainlineTestModuleController -->
     <option name="compatibility:module-arg" value="uprobestats-test:enable:true" />
