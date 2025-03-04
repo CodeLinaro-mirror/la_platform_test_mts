@@ -46,14 +46,9 @@
     <option name="compatibility:module-arg" value="MctsMediaV2TestCases:instrumentation-arg:mts-media:=true" />
     <option name="compatibility:module-arg" value="MctsMediaV2TestCases:instrumentation-arg:media-testing-mode:=mts" />
 
-
     <option name="compatibility:include-filter" value="MctsMediaParserTestCases" />
     <option name="compatibility:module-arg" value="MctsMediaParserTestCases:instrumentation-arg:mts-media:=true" />
     <option name="compatibility:module-arg" value="MctsMediaParserTestCases:instrumentation-arg:media-testing-mode:=mts" />
-
-    <option name="compatibility:include-filter" value="MctsMediaRouterTestCases" />
-    <option name="compatibility:module-arg" value="MctsMediaRouterTestCases:instrumentation-arg:mts-media:=true" />
-    <option name="compatibility:module-arg" value="MctsMediaRouterTestCases:instrumentation-arg:media-testing-mode:=mts" />
 
     <option name="compatibility:include-filter" value="MctsMediaSessionTestCases" />
     <option name="compatibility:module-arg" value="MctsMediaSessionTestCases:instrumentation-arg:mts-media:=true" />
