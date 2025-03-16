@@ -26,12 +26,10 @@
     <option name="compatibility:include-filter" value="bluetooth_packet_parser_test" />
     <option name="compatibility:include-filter" value="bluetooth_ras_test" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-a2dp-provider-info" />
-    <!-- TODO(b/396280521): Re-enable bluetooth-test-audio-hal-aidl-leaudio-utils once the test is fixed. -->
-    <!-- <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-aidl-leaudio-utils" /> -->
+    <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-aidl-leaudio-utils" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-hfp-client-interface" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-le-audio-software" />
-    <!-- TODO(b/396279943): Re-enable bluetooth-test-audio-hal-interface once the test is fixed. -->
-    <!-- <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-interface" /> -->
+    <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-interface" />
     <option name="compatibility:include-filter" value="bluetooth_test_broadcaster" />
     <option name="compatibility:include-filter" value="bluetooth_test_broadcaster_state_machine" />
     <option name="compatibility:include-filter" value="bluetooth_test_common" />
