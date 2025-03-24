@@ -49,7 +49,6 @@
     <option name="compatibility:include-filter" value="net_test_bta_gatt" />
     <option name="compatibility:include-filter" value="net_test_bta_jv" />
     <option name="compatibility:include-filter" value="net_test_bta_security" />
-    <option name="compatibility:include-filter" value="net_test_btcore" />
     <option name="compatibility:include-filter" value="net_test_btif" />
     <option name="compatibility:include-filter" value="net_test_btif_avrcp_audio_track" />
     <option name="compatibility:include-filter" value="net_test_btif_hf_client_service" />
@@ -121,7 +120,6 @@
     <option name="compatibility:module-arg" value="net_test_bta_gatt:enable:true" />
     <option name="compatibility:module-arg" value="net_test_bta_jv:enable:true" />
     <option name="compatibility:module-arg" value="net_test_bta_security:enable:true" />
-    <option name="compatibility:module-arg" value="net_test_btcore:enable:true" />
     <option name="compatibility:module-arg" value="net_test_btif:enable:true" />
     <option name="compatibility:module-arg" value="net_test_btif_avrcp_audio_track:enable:true" />
     <option name="compatibility:module-arg" value="net_test_btif_hf_client_service:enable:true" />
