@@ -36,6 +36,7 @@
     <option name="compatibility:include-filter" value="art_standalone_runtime_tests"/>
     <option name="compatibility:include-filter" value="art_standalone_sigchain_tests"/>
     <option name="compatibility:include-filter" value="libnativebridge-lazy-tests"/>
+    <option name="compatibility:include-filter" value="libnativebridge-tests"/>
     <option name="compatibility:include-filter" value="libnativeloader_test"/>
     <!-- Enable MainlineTestModuleController for ART gtests. -->
     <option name="compatibility:module-arg" value="art_libnativebridge_cts_tests:enable:true"/>
@@ -58,5 +59,6 @@
     <option name="compatibility:module-arg" value="art_standalone_runtime_tests:enable:true"/>
     <option name="compatibility:module-arg" value="art_standalone_sigchain_tests:enable:true"/>
     <option name="compatibility:module-arg" value="libnativebridge-lazy-tests:enable:true"/>
+    <option name="compatibility:module-arg" value="libnativebridge-tests:enable:true"/>
     <option name="compatibility:module-arg" value="libnativeloader_test:enable:true"/>
 </configuration>
