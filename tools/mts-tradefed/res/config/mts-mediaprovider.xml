@@ -21,5 +21,6 @@
     <include name="mts-mediaprovider-tests-list-eng-only" />
 
     <option name="plan" value="mts-mediaprovider" />
+    <option name="compatibility:primary-abi-only" value="true" />
 
 </configuration>
