@@ -21,6 +21,8 @@
     <option name="compatibility:include-filter"
             value="OnDevicePersonalizationManagingServicesTests" />
     <option name="compatibility:include-filter"
+            value="OnDevicePersonalizationEndToEndTests" />
+    <option name="compatibility:include-filter"
             value="OnDevicePersonalizationPluginTests" />
     <option name="compatibility:include-filter"
             value="OnDevicePersonalizationSystemServiceImplTests" />
@@ -33,6 +35,7 @@
     <option name="compatibility:module-arg" value="CtsOnDevicePersonalizationConfigTests:enable:true" />
     <option name="compatibility:module-arg" value="FrameworkOnDevicePersonalizationTests:enable:true" />
     <option name="compatibility:module-arg" value="OnDevicePersonalizationManagingServicesTests:enable:true" />
+    <option name="compatibility:module-arg" value="OnDevicePersonalizationEndToEndTests:enable:true" />
     <option name="compatibility:module-arg" value="OnDevicePersonalizationPluginTests:enable:true" />
     <option name="compatibility:module-arg" value="OnDevicePersonalizationSystemServiceImplTests:enable:true" />
     <option name="compatibility:module-arg" value="OdpChronicleTests:enable:true" />
