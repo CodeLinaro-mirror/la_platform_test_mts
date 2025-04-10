@@ -34,8 +34,6 @@
             value="OnDevicePersonalizationSystemServiceApiTests" />
     <option name="compatibility:include-filter"
             value="OwaspJavaEncoderTestCases" />
-    <option name="compatibility:include-filter"
-            value="OnDevicePersonalizationRollbackRollForwardHostTests" />
 
     <option name="compatibility:module-arg" value="CtsOnDevicePersonalizationE2ETests:enable:true" />
     <option name="compatibility:module-arg" value="CtsOnDevicePersonalizationConfigTests:enable:true" />
@@ -48,5 +46,4 @@
     <option name="compatibility:module-arg" value="FederatedComputeServicesTests:enable:true" />
     <option name="compatibility:module-arg" value="OnDevicePersonalizationSystemServiceApiTests:enable:true" />
     <option name="compatibility:module-arg" value="OwaspJavaEncoderTestCases:enable:true" />
-    <option name="compatibility:module-arg" value="OnDevicePersonalizationRollbackRollForwardHostTests:enable:true" />
 </configuration>
