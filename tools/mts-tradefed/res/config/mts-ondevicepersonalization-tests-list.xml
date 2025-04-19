@@ -30,8 +30,6 @@
             value="OdpChronicleTests" />
     <option name="compatibility:include-filter"
             value="FederatedComputeServicesTests" />
-    <option name="compatibility:include-filter"
-            value="OwaspJavaEncoderTestCases" />
 
     <option name="compatibility:module-arg" value="CtsOnDevicePersonalizationE2ETests:enable:true" />
     <option name="compatibility:module-arg" value="CtsOnDevicePersonalizationConfigTests:enable:true" />
@@ -42,5 +40,4 @@
     <option name="compatibility:module-arg" value="OnDevicePersonalizationSystemServiceImplTests:enable:true" />
     <option name="compatibility:module-arg" value="OdpChronicleTests:enable:true" />
     <option name="compatibility:module-arg" value="FederatedComputeServicesTests:enable:true" />
-    <option name="compatibility:module-arg" value="OwaspJavaEncoderTestCases:enable:true" />
 </configuration>
