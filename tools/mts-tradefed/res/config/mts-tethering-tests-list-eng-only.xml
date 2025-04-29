@@ -15,6 +15,7 @@
 -->
 <configuration description="List of tethering MTS tests that need root access or userdebug build.">
     <option name="compatibility:include-filter" value="bpf_existence_test" />
+    <option name="compatibility:include-filter" value="libnetworkstats_test" />
     <option name="compatibility:include-filter" value="connectivity_native_test" />
     <option name="compatibility:include-filter" value="ThreadNetworkIntegrationTests" />
 </configuration>
