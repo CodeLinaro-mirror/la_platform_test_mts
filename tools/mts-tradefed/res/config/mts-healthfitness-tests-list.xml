@@ -29,7 +29,6 @@
       <option name="compatibility:include-filter" value="CtsExerciseRouteTestCases" />
       <option name="compatibility:include-filter" value="CtsHealthFitnessPhrTestCases" />
       <option name="compatibility:include-filter" value="HealthConnectControllerDataScreensNewTests" />
-      <option name="compatibility:include-filter" value="HealthConnectControllerDataScreensOldTests" />
       <option name="compatibility:include-filter" value="HealthConnectControllerDeletionTests" />
       <option name="compatibility:include-filter" value="HealthConnectControllerExerciseRouteTests" />
       <option name="compatibility:include-filter" value="HealthConnectControllerExportTests" />
@@ -57,7 +56,6 @@
       <option name="compatibility:module-arg" value="CtsExerciseRouteTestCases:enable:true" />
       <option name="compatibility:module-arg" value="CtsHealthFitnessPhrTestCases:enable:true" />
       <option name="compatibility:module-arg" value="HealthConnectControllerDataScreensNewTests:enable:true" />
-      <option name="compatibility:module-arg" value="HealthConnectControllerDataScreensOldTests:enable:true" />
       <option name="compatibility:module-arg" value="HealthConnectControllerDeletionTests:enable:true" />
       <option name="compatibility:module-arg" value="HealthConnectControllerExerciseRouteTests:enable:true" />
       <option name="compatibility:module-arg" value="HealthConnectControllerExportTests:enable:true" />
