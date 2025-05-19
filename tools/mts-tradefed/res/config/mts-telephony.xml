@@ -13,26 +13,11 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-
 <configuration description="Runs MTS-telephony from a pre-existing MTS installation">
 
     <include name="mts" />
-    <include name="mts-exclude" />
+
+    <include name="mts-telephony-tests-list" />
 
     <option name="plan" value="mts-telephony" />
-    <option name="compatibility:include-filter" value="FrameworksTelephonyTests" />
-    <option name="compatibility:include-filter" value="ImsCommonTests" />
-    <option name="compatibility:include-filter" value="CtsSimRestrictedApisTestCases" />
-    <option name="compatibility:include-filter" value="CtsTelephony3TestCases" />
-    <option name="compatibility:include-filter" value="CtsTelephony2TestCases" />
-    <option name="compatibility:include-filter" value="CtsTelephonyTestCases" />
-
-    <!-- TODO: Uncomment this after the instrumentation signature issue is resolved:
-     MTS runs on goog/dev-keys signed devices, but MTS is built with aosp/test-keys so
-     instrumentation doesn't work properly. Solution is pending, either a short term solution
-     based on adding a new MTS target in vendor/unbundled_google or something else the
-     release team cooks up.
-    <option name="compatibility:include-filter" value="TeleServiceTests" />
-    -->
-    <option name="compatibility:primary-abi-only" value="true" />
 </configuration>
