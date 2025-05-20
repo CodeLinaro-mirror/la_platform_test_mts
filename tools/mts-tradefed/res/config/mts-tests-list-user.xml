@@ -42,7 +42,7 @@
     <include name="mts-scheduling-tests-list" />
     <include name="mts-sdkextensions-tests-list" />
     <include name="mts-statsd-tests-list-user" />
-    <!-- TODO: Enable when 25Q4 is next. include name="mts-telephony-tests-list-user" / -->
+    <!-- TODO: Enable when 25Q4 is next. include name="mts-telephony2-tests-list-user" / -->
     <include name="mts-tethering-tests-list-user" />
     <include name="mts-tzdata-tests-list" />
     <!-- TODO: Enable when 25Q2 is next. include name="mts-uprobestats-tests-list-user" / -->
