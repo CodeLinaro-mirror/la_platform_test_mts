@@ -14,6 +14,25 @@
      limitations under the License.
 -->
 <configuration description="List of PTS-bot Bluetooth MTS tests.">
-    <option name="compatibility:include-filter" value="pts-bot-mts" />
+    <option name="compatibility:include-filter" value="pts-bot-mts AVCTP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts AVDTP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts AVRCP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts BNEP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts GAP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts GATT" />
+    <option name="compatibility:include-filter" value="pts-bot-mts HAP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts HFP_HF" />
+    <option name="compatibility:include-filter" value="pts-bot-mts HFP_AG" />
+    <option name="compatibility:include-filter" value="pts-bot-mts HID" />
+    <option name="compatibility:include-filter" value="pts-bot-mts HOGP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts L2CAP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts MAP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts OPP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts PAN" />
+    <option name="compatibility:include-filter" value="pts-bot-mts PBAP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts RFCOMM" />
+    <option name="compatibility:include-filter" value="pts-bot-mts SDP" />
+    <option name="compatibility:include-filter" value="pts-bot-mts SM" />
+    <option name="compatibility:include-filter" value="pts-bot-mts VCP" />
     <option name="compatibility:module-arg" value="pts-bot-mts:enable:true" />
 </configuration>
