@@ -29,7 +29,6 @@
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-aidl-leaudio-utils" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-hfp-client-interface" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-le-audio-software" />
-    <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-interface" />
     <option name="compatibility:include-filter" value="bluetooth_test_broadcaster" />
     <option name="compatibility:include-filter" value="bluetooth_test_broadcaster_state_machine" />
     <option name="compatibility:include-filter" value="bluetooth_test_common" />
@@ -100,7 +99,6 @@
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-aidl-leaudio-utils:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-hfp-client-interface:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-le-audio-software:enable:true" />
-    <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-interface:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_test_broadcaster:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_test_broadcaster_state_machine:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_test_common:enable:true" />
