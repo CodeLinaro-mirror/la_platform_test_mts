@@ -16,6 +16,7 @@
       <option name="compatibility:include-filter" value="CtsHealthFitnessDeviceTestCasesNoPermission" />
       <option name="compatibility:include-filter" value="CtsHealthFitnessDeviceTestCasesNotAllPermissionsAreGranted" />
       <option name="compatibility:include-filter" value="HealthFitnessUnitTests" />
+      <option name="compatibility:include-filter" value="HealthFitnessFrameworkUnitTests" />
       <option name="compatibility:include-filter" value="CtsHealthConnectControllerTestCases" />
       <option name="compatibility:include-filter" value="HealthFitnessIntegrationTests" />
       <option name="compatibility:include-filter" value="HealthConnectBackupRestoreUnitTests" />
@@ -25,7 +26,7 @@
       <option name="compatibility:include-filter" value="HealthFitnessIntegrationBackupRestoreTests"/>
       <option name="compatibility:include-filter" value="HealthFitnessIntegrationExportImportTests"/>
       <option name="compatibility:include-filter" value="CtsHealthConnectHostSideDeviceTestCases" />
-     <option name="compatibility:include-filter" value="CtsHealthConnectHostTestCases" />
+      <option name="compatibility:include-filter" value="CtsHealthConnectHostTestCases" />
       <option name="compatibility:include-filter" value="CtsExerciseRouteTestCases" />
       <option name="compatibility:include-filter" value="CtsHealthFitnessPhrTestCases" />
       <option name="compatibility:include-filter" value="HealthConnectControllerDataScreensNewTests" />
@@ -44,6 +45,7 @@
       <option name="compatibility:module-arg" value="CtsHealthFitnessDeviceTestCasesNotAllPermissionsAreGranted:enable:true" />
       <option name="compatibility:module-arg" value="HealthFitnessUnitTests:enable:true" />
       <option name="compatibility:module-arg" value="CtsHealthConnectControllerTestCases:enable:true" />
+      <option name="compatibility:module-arg" value="HealthFitnessUnitTests:enable:true" />
       <option name="compatibility:module-arg" value="HealthFitnessIntegrationTests:enable:true" />
       <option name="compatibility:module-arg" value="HealthConnectBackupRestoreUnitTests:enable:true" />
       <option name="compatibility:module-arg" value="CtsHealthFitnessDeviceTestCasesHistoricAccessLimitWithPermission:enable:true" />
