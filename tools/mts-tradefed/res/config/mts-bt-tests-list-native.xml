@@ -25,7 +25,7 @@
     <option name="compatibility:include-filter" value="bluetooth_le_audio_test" />
     <option name="compatibility:include-filter" value="bluetooth_packet_parser_test" />
     <option name="compatibility:include-filter" value="bluetooth_ras_test" />
-    <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-a2dp-provider-info" />
+    <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-a2dp" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-aidl-leaudio-utils" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-hfp-client-interface" />
     <option name="compatibility:include-filter" value="bluetooth-test-audio-hal-le-audio-software" />
@@ -95,7 +95,7 @@
     <option name="compatibility:module-arg" value="bluetooth_le_audio_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_packet_parser_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_ras_test:enable:true" />
-    <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-a2dp-provider-info:enable:true" />
+    <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-a2dp:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-aidl-leaudio-utils:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-hfp-client-interface:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth-test-audio-hal-le-audio-software:enable:true" />
