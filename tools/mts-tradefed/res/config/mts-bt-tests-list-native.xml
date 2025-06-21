@@ -19,6 +19,7 @@
     <option name="compatibility:include-filter" value="bluetooth_csis_test" />
     <option name="compatibility:include-filter" value="bluetooth_groups_test" />
     <option name="compatibility:include-filter" value="bluetooth_has_test" />
+    <option name="compatibility:include-filter" value="bluetooth_hd_test" />
     <option name="compatibility:include-filter" value="bluetooth_hh_test" />
     <option name="compatibility:include-filter" value="bluetooth_le_audio_client_test" />
     <option name="compatibility:include-filter" value="bluetooth_le_audio_codec_manager_test" />
@@ -89,6 +90,7 @@
     <option name="compatibility:module-arg" value="bluetooth_csis_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_groups_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_has_test:enable:true" />
+    <option name="compatibility:module-arg" value="bluetooth_hd_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_hh_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_le_audio_client_test:enable:true" />
     <option name="compatibility:module-arg" value="bluetooth_le_audio_codec_manager_test:enable:true" />
