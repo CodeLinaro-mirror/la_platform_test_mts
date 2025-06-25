@@ -15,9 +15,4 @@
 -->
 
 <configuration description="List of NFC MTS tests that need root access.">
-    <option name="compatibility:include-filter" value="libnfc-nci-tests" />
-    <option name="compatibility:include-filter" value="libnfc-nci-jni-tests" />
-
-    <option name="compatibility:module-arg" value="libnfc-nci-tests:enable:true" />
-    <option name="compatibility:module-arg" value="libnfc-nci-jni-tests:enable:true" />
 </configuration>
