@@ -22,4 +22,5 @@
     <include name="mts-documentsUI-usedapi-tests-list" />
 
     <option name="plan" value="mts-documentsUI" />
+    <option name="compatibility:primary-abi-only" value="true" />
 </configuration>
