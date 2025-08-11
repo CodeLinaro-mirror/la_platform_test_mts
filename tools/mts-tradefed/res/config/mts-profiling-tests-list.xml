@@ -16,6 +16,8 @@
 
 <configuration description="List of profiling module MTS tests">
   <option name="compatibility:include-filter" value="CtsProfilingModuleTests" />
+  <option name="compatibility:include-filter" value="MtsAnomalyDetectorTests" />
 
   <option name="compatibility:module-arg" value="CtsProfilingMaduleTests:enable:true" />
+  <option name="compatibility:module-arg" value="MtsAnomalyDetectorTests:enable:true" />
 </configuration>
