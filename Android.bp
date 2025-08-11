@@ -1,0 +1,290 @@
+//
+// Copyright (C) 2025 The Android Open Source Project.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+compatibility_test_suite_package {
+    name: "mts",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+}
+
+compatibility_test_suite_package {
+    name: "mts-adbd",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-adservices",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-adservices-cts-only",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-adservices-unittest-only",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-appsearch",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-art",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-bluetooth",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-bt",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-cellbroadcast",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-configinfrastructure",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-conscrypt",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-crashrecovery",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-cronet",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-dnsresolver",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-documentsui",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-extservices",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-healthfitness",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-ipsec",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-mainline-infra",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-media",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-mediaprovider",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-networking",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-neuralnetworks",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-nfc",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-ondevicepersonalization",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-permission",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-profiling",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-rkpd",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-scheduling",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-sdkextensions",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-statsd",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-telephony2",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-tethering",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-tzdata",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-uprobestats",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-uwb",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-webviewbootstrap",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
+
+compatibility_test_suite_package {
+    name: "mts-wifi",
+    tradefed: "mts-tradefed",
+    readme: "README.md",
+    test_suite_subdir: "android-mts",
+}
