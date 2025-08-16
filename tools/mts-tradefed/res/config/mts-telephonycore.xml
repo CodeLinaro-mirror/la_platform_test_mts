@@ -17,7 +17,7 @@
 
     <include name="mts" />
 
-    <include name="mts-telephony2-tests-list" />
+    <include name="mts-telephonycore-tests-list" />
 
-    <option name="plan" value="mts-telephony2" />
+    <option name="plan" value="mts-telephonycore" />
 </configuration>
