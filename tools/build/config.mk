@@ -55,7 +55,7 @@ mts_modules += \
                scheduling \
                sdkextensions \
                statsd \
-               telephony2 \
+               telephonycore \
                tethering \
                tzdata \
                uprobestats \
