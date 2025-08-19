@@ -241,7 +241,7 @@ compatibility_test_suite_package {
 }
 
 compatibility_test_suite_package {
-    name: "mts-telephony2",
+    name: "mts-telephonycore",
     tradefed: "mts-tradefed",
     readme: "README.md",
     test_suite_subdir: "android-mts",
